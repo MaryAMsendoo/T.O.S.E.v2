@@ -19,7 +19,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
-            className="text-3xl lg:text-4xl xl:text-5xl font-bold leading-[1.5] tracking-wider uppercase]"
+            className="text-3xl lg:text-4xl xl:text-5xl font-bold leading-normal tracking-wider uppercase"
           >
             <span className="text-primary">SMARTEST</span>{" "}
             <span className="text-white">WAY TO</span>
@@ -34,7 +34,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="text-base lg:text-md max-w-md leading-[2] text-white/55"
+            className="text-base lg:text-md max-w-md leading-loose text-white/55"
           >
             Book talent, secure payments, and manage contracts in one platform,while your AI Chief of Staff handles the rest for entertainment professionals.
           </motion.p>
@@ -52,7 +52,7 @@ export default function HeroSection() {
                 "font-bold text-sm tracking-wide text-white",
                 "transition-all duration-300 hover:scale-105",
                 "hover:shadow-[0_0_40px_rgba(129,118,255,0.55)]",
-                "bg-gradient-to-br from-[#7b6ff0] to-[#5b4fcf]"
+                "bg-linear-to-br from-[#7b6ff0] to-[#5b4fcf]"
               )}
             >
               Get Started
@@ -69,7 +69,7 @@ export default function HeroSection() {
                 "font-bold text-sm tracking-wide text-primary",
                 "transition-all duration-300 hover:scale-105",
                 "hover:shadow-[0_0_40px_rgba(129,118,255,0.55)]",
-                "border border-1 border-primary",
+                "border border-primary",
               )}
             >
               Contact Us
@@ -79,21 +79,21 @@ export default function HeroSection() {
 
 
         {/* right column * */}
-        <div className="flex-1 relative flex items-center justify-center min-h-[600px]">
+        <div className="flex-1 relative flex items-center justify-center min-h-150">
           {/* LARGE slanty pill — sits behind the phone, tilted ~18deg */}
           <motion.div
             aria-hidden
             initial={{ opacity: 0, scale: 0.85 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.1, ease: "easeOut" }}
-            className="pointer-events-none relative -rotate-[200deg] w-[450px] md:h-[800px] h-[600px] rounded-b-full bg-gradient-to-t from-[#6c63ff] via-[#121221] to-[#07070d] opacity-75"
+            className="pointer-events-none relative rotate-[-200deg] w-112.5 md:h-200 h-150 rounded-b-full bg-linear-to-t from-[#6c63ff] via-[#121221] to-[#07070d] opacity-75"
           >
             <Image
               src="/img5.png"
               alt="T.O.S.E app on mobile"
               width={1000}
               height={1000}
-              className="absolute md:top-1/3 top-1/4 max-w-[900px] w-[450px] lg:w-[550px] object-cover rotate-[200deg]"
+              className="absolute md:top-1/3 top-1/4 max-w-225 w-112.5 lg:w-137.5 object-cover rotate-200"
               priority
             />          </motion.div>
 
@@ -103,7 +103,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1.0, delay: 0.15, ease: "easeOut" }}
-            className=" absolute -right-[3%] pointer-events-none absolut -rotate-[200deg] w-[30px] h-[250px] rounded-b-full bg-gradient-to-t from-[#6c63ff] via-[#121221] to-[#0a0914] opacity-75"
+            className=" absolute right-[-3%] pointer-events-none absolut rotate-[-200deg] w-7.5 h-62.5 rounded-b-full bg-linear-to-t from-[#6c63ff] via-[#121221] to-[#0a0914] opacity-75"
           />
           
 
@@ -119,7 +119,7 @@ export default function HeroSection() {
               alt=""
               width={160}
               height={110}
-              className="w-[180px] lg:w-[280px] object-contain drop-shadow-[0_12px_32px_rgba(0,0,0,0.6)] rounded-2xl"
+              className="w-45 lg:w-70 object-contain drop-shadow-[0_12px_32px_rgba(0,0,0,0.6)] rounded-2xl"
             />
           </motion.div>
 

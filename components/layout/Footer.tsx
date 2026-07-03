@@ -64,7 +64,7 @@ export default function Footer() {
       {/* Radial glow top-centre */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px]"
+        className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-150 h-75"
         style={{
           background:
             "radial-gradient(ellipse at top, rgba(108,59,203,0.12) 0%, transparent 70%)",
@@ -114,7 +114,7 @@ export default function Footer() {
                   aria-label={label}
                   className={cn(
                     "w-9 h-9 rounded-xl flex items-center justify-center",
-                    "bg-white/[0.05] border border-border-dark text-text-muted",
+                    "bg-white/5 border border-border-dark text-text-muted",
                     "hover:text-text-white hover:bg-primary/20 hover:border-primary/40",
                     "transition-all duration-200"
                   )}

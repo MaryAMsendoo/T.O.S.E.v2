@@ -117,7 +117,7 @@ export default function FeaturesSection() {
             {/* Left purple radial glow — enhanced animation */}
             <motion.div
                 aria-hidden
-                className="pointer-events-none absolute left-[-100px] top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full"
+                className="pointer-events-none absolute -left-25 top-1/2 -translate-y-1/2 w-125 h-125 rounded-full"
                 style={{
                     background: "radial-gradient(circle, rgba(108,59,203,0.25) 0%, transparent 70%)",
                 }}
@@ -135,7 +135,7 @@ export default function FeaturesSection() {
             {/* Right subtle glow - added for balance */}
             <motion.div
                 aria-hidden
-                className="pointer-events-none absolute right-[-100px] top-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full"
+                className="pointer-events-none absolute -right-25 top-1/2 -translate-y-1/2 w-100 h-100 rounded-full"
                 style={{
                     background: "radial-gradient(circle, rgba(79,140,247,0.1) 0%, transparent 70%)",
                 }}
@@ -155,12 +155,12 @@ export default function FeaturesSection() {
             <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
 
                 {/* ── LEFT — main image + 2 tasteful floating cards ── */}
-                <div className="relative flex items-center justify-center h-auto lg:h-[580px]">
+                <div className="relative flex items-center justify-center h-auto lg:h-145">
 
                     {/* Purple circle behind image — animated */}
                     <motion.div
                         aria-hidden
-                        className="absolute w-[340px] h-[800px] rounded-t-full rotate-[20deg]"
+                        className="absolute w-85 h-200 rounded-t-full rotate-20"
                         style={{
                             background: "radial-gradient(circle, rgba(108,59,203,0.5) 0%, rgba(79,140,247, .5) 60%, transparent 100%)",
                             top: "50%",
@@ -175,7 +175,7 @@ export default function FeaturesSection() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="relative z-10 max-w-full w-[300px] lg:w-[700px] drop-shadow-[0_40px_80px_rgba(0,0,0,0.7)]"
+                        className="relative z-10 max-w-full w-75 lg:w-175 drop-shadow-[0_40px_80px_rgba(0,0,0,0.7)]"
                     >
                         <Image
                             src="/img1.png"
@@ -192,7 +192,7 @@ export default function FeaturesSection() {
                         whileInView={{ opacity: 1, x: 0, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.65, delay: 0.3 }}
-                        className="absolute top-[5%] left-[-2%] z-20 w-[160px] lg:w-[190px] animate-float"
+                        className="absolute top-[5%] left-[-2%] z-20 w-40 lg:w-47.5 animate-float"
                     >
                         <Image
                             src="/f3.png"

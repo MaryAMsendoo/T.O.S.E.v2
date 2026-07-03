@@ -65,8 +65,8 @@ function Dropdown({
       transition={{ duration: 0.18, ease: "easeOut" }}
       className={cn(
         "absolute top-full left-0",
-        "min-w-[200px] py-2 z-50",
-        "bg-[#12122b] border border-white/[0.08]",
+        "min-w-50 py-2 z-50",
+        "bg-[#12122b] border border-white/8",
         "shadow-[0_16px_48px_rgba(0,0,0,0.6)]"
       )}
     >
@@ -79,8 +79,8 @@ function Dropdown({
               className={cn(
                 "block px-6 py-3 text-xs font-bold tracking-widest transition-colors duration-150",
                 childActive
-                  ? "text-[#8176ff] bg-white/[0.04]"
-                  : "text-white/70 hover:text-white hover:bg-white/[0.05]"
+                  ? "text-[#8176ff] bg-white/4"
+                  : "text-white/70 hover:text-white hover:bg-white/5"
               )}
             >
               {item.label}
@@ -149,7 +149,7 @@ function NavItem({ link }: { link: typeof NAV_LINKS[0] }) {
           {isActive && (
             <motion.span
               layoutId="nav-underline"
-              className="absolute bottom-0 left-4 right-4 h-[2px] rounded-full"
+              className="absolute bottom-0 left-4 right-4 h-0.5 rounded-full"
               style={{ background: "#8176ff" }}
               transition={{ type: "spring", stiffness: 380, damping: 30 }}
             />
@@ -189,11 +189,11 @@ export default function Navbar() {
         className={cn(
           "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
           scrolled
-            ? "bg-[#0e0e1f]/90 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)] border-b border-white/[0.06]"
+            ? "bg-[#0e0e1f]/90 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.4)] border-b border-white/6"
             : "bg-transparent"
         )}
       >
-        <nav className="max-w-7xl mx-auto px-6 lg:px-12 h-[72px] flex items-center justify-between gap-8">
+        <nav className="max-w-7xl mx-auto px-6 lg:px-12 h-18 flex items-center justify-between gap-8">
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 shrink-0">
@@ -248,8 +248,8 @@ export default function Navbar() {
             exit  ={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.22 }}
             className={cn(
-              "fixed top-[72px] left-0 right-0 z-40 lg:hidden",
-              "bg-[#12122b]/97 backdrop-blur-xl border-b border-white/[0.08]",
+              "fixed top-18 left-0 right-0 z-40 lg:hidden",
+              "bg-[#12122b]/97 backdrop-blur-xl border-b border-white/8",
               "px-6 py-6 flex flex-col gap-1"
             )}
           >
@@ -264,7 +264,7 @@ export default function Navbar() {
                   <Link
                     href={link.href === "#" ? (link.children?.[0]?.href ?? "#") : link.href}
                     className={cn(
-                      "block px-2 py-3 text-xs font-black tracking-widest transition-colors border-b border-white/[0.05]",
+                      "block px-2 py-3 text-xs font-black tracking-widest transition-colors border-b border-white/5",
                       mobileActive ? "text-[#8176ff]" : "text-white/70 hover:text-white"
                     )}
                   >
