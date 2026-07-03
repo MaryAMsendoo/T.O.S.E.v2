@@ -1,0 +1,1640 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-hidden="true">
+
+  <style>
+@keyframes vayro-scatter-drift-1 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-44.26px, 16.28px); }
+}
+.vayro-scatter-drift-1 {
+  animation: vayro-scatter-drift-1 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.961s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-2 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-6.27px, 54.48px); }
+}
+.vayro-scatter-drift-2 {
+  animation: vayro-scatter-drift-2 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.814s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-3 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-38.75px, -36.06px); }
+}
+.vayro-scatter-drift-3 {
+  animation: vayro-scatter-drift-3 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.215s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-4 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-35.49px, 57.00px); }
+}
+.vayro-scatter-drift-4 {
+  animation: vayro-scatter-drift-4 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.747s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-5 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-0.33px, 66.35px); }
+}
+.vayro-scatter-drift-5 {
+  animation: vayro-scatter-drift-5 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.759s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-6 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-5.09px, -45.23px); }
+}
+.vayro-scatter-drift-6 {
+  animation: vayro-scatter-drift-6 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.861s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-7 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-46.45px, -21.31px); }
+}
+.vayro-scatter-drift-7 {
+  animation: vayro-scatter-drift-7 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.317s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-8 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(37.71px, -37.80px); }
+}
+.vayro-scatter-drift-8 {
+  animation: vayro-scatter-drift-8 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.529s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-9 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(62.95px, -36.58px); }
+}
+.vayro-scatter-drift-9 {
+  animation: vayro-scatter-drift-9 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.391s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-10 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-40.03px, -28.29px); }
+}
+.vayro-scatter-drift-10 {
+  animation: vayro-scatter-drift-10 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.011s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-11 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(30.77px, 43.76px); }
+}
+.vayro-scatter-drift-11 {
+  animation: vayro-scatter-drift-11 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.808s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-12 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-49.31px, 15.60px); }
+}
+.vayro-scatter-drift-12 {
+  animation: vayro-scatter-drift-12 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-4.989s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-13 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-38.80px, -53.69px); }
+}
+.vayro-scatter-drift-13 {
+  animation: vayro-scatter-drift-13 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.705s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-14 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(47.54px, -17.40px); }
+}
+.vayro-scatter-drift-14 {
+  animation: vayro-scatter-drift-14 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.481s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-15 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-52.04px, -9.89px); }
+}
+.vayro-scatter-drift-15 {
+  animation: vayro-scatter-drift-15 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.032s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-16 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(42.65px, -10.42px); }
+}
+.vayro-scatter-drift-16 {
+  animation: vayro-scatter-drift-16 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.119s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-17 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(31.27px, -65.12px); }
+}
+.vayro-scatter-drift-17 {
+  animation: vayro-scatter-drift-17 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.499s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-18 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-12.05px, 62.55px); }
+}
+.vayro-scatter-drift-18 {
+  animation: vayro-scatter-drift-18 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.453s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-19 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(46.12px, -25.96px); }
+}
+.vayro-scatter-drift-19 {
+  animation: vayro-scatter-drift-19 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.431s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-20 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-32.84px, -29.84px); }
+}
+.vayro-scatter-drift-20 {
+  animation: vayro-scatter-drift-20 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-5.576s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-21 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(33.63px, 48.87px); }
+}
+.vayro-scatter-drift-21 {
+  animation: vayro-scatter-drift-21 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.075s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-22 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-31.14px, -50.80px); }
+}
+.vayro-scatter-drift-22 {
+  animation: vayro-scatter-drift-22 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.764s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-23 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(17.09px, 44.95px); }
+}
+.vayro-scatter-drift-23 {
+  animation: vayro-scatter-drift-23 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.134s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-24 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(36.24px, -55.36px); }
+}
+.vayro-scatter-drift-24 {
+  animation: vayro-scatter-drift-24 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.585s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-25 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(17.73px, -51.57px); }
+}
+.vayro-scatter-drift-25 {
+  animation: vayro-scatter-drift-25 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.292s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-26 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-38.67px, 39.73px); }
+}
+.vayro-scatter-drift-26 {
+  animation: vayro-scatter-drift-26 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.555s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-27 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(45.66px, 19.66px); }
+}
+.vayro-scatter-drift-27 {
+  animation: vayro-scatter-drift-27 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.971s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-28 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(58.81px, -19.30px); }
+}
+.vayro-scatter-drift-28 {
+  animation: vayro-scatter-drift-28 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.330s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-29 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(44.53px, -26.49px); }
+}
+.vayro-scatter-drift-29 {
+  animation: vayro-scatter-drift-29 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.171s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-30 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-35.02px, 37.05px); }
+}
+.vayro-scatter-drift-30 {
+  animation: vayro-scatter-drift-30 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.652s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-31 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-33.93px, -41.28px); }
+}
+.vayro-scatter-drift-31 {
+  animation: vayro-scatter-drift-31 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.302s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-32 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-3.80px, -62.69px); }
+}
+.vayro-scatter-drift-32 {
+  animation: vayro-scatter-drift-32 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.205s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-33 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(54.80px, -2.54px); }
+}
+.vayro-scatter-drift-33 {
+  animation: vayro-scatter-drift-33 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.523s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-34 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-40.27px, -53.69px); }
+}
+.vayro-scatter-drift-34 {
+  animation: vayro-scatter-drift-34 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.443s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-35 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(16.76px, 40.81px); }
+}
+.vayro-scatter-drift-35 {
+  animation: vayro-scatter-drift-35 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.863s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-36 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-60.58px, -17.15px); }
+}
+.vayro-scatter-drift-36 {
+  animation: vayro-scatter-drift-36 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.542s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-37 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(43.43px, -37.12px); }
+}
+.vayro-scatter-drift-37 {
+  animation: vayro-scatter-drift-37 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.017s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-38 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(21.72px, 56.78px); }
+}
+.vayro-scatter-drift-38 {
+  animation: vayro-scatter-drift-38 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.050s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-39 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-30.46px, 37.68px); }
+}
+.vayro-scatter-drift-39 {
+  animation: vayro-scatter-drift-39 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.707s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-40 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-39.03px, -35.94px); }
+}
+.vayro-scatter-drift-40 {
+  animation: vayro-scatter-drift-40 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.619s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-41 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(54.37px, -13.50px); }
+}
+.vayro-scatter-drift-41 {
+  animation: vayro-scatter-drift-41 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.463s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-42 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-41.05px, -27.24px); }
+}
+.vayro-scatter-drift-42 {
+  animation: vayro-scatter-drift-42 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.103s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-43 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(62.37px, 25.34px); }
+}
+.vayro-scatter-drift-43 {
+  animation: vayro-scatter-drift-43 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.078s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-44 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(15.93px, -53.47px); }
+}
+.vayro-scatter-drift-44 {
+  animation: vayro-scatter-drift-44 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.000s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-45 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-7.33px, -69.14px); }
+}
+.vayro-scatter-drift-45 {
+  animation: vayro-scatter-drift-45 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-7.585s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-46 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(47.16px, 50.18px); }
+}
+.vayro-scatter-drift-46 {
+  animation: vayro-scatter-drift-46 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-1.548s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-47 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(30.38px, 36.56px); }
+}
+.vayro-scatter-drift-47 {
+  animation: vayro-scatter-drift-47 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.939s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-48 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-60.64px, 21.15px); }
+}
+.vayro-scatter-drift-48 {
+  animation: vayro-scatter-drift-48 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-4.940s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-49 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-57.38px, -17.45px); }
+}
+.vayro-scatter-drift-49 {
+  animation: vayro-scatter-drift-49 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-5.690s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-50 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(15.34px, 51.13px); }
+}
+.vayro-scatter-drift-50 {
+  animation: vayro-scatter-drift-50 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-4.044s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-51 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(1.08px, 70.94px); }
+}
+.vayro-scatter-drift-51 {
+  animation: vayro-scatter-drift-51 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.072s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-52 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-41.31px, -17.18px); }
+}
+.vayro-scatter-drift-52 {
+  animation: vayro-scatter-drift-52 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.769s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-53 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-50.05px, -38.29px); }
+}
+.vayro-scatter-drift-53 {
+  animation: vayro-scatter-drift-53 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.864s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-54 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(11.47px, 64.67px); }
+}
+.vayro-scatter-drift-54 {
+  animation: vayro-scatter-drift-54 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-4.998s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-55 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(56.87px, -7.16px); }
+}
+.vayro-scatter-drift-55 {
+  animation: vayro-scatter-drift-55 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-3.729s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-56 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-71.58px, 12.26px); }
+}
+.vayro-scatter-drift-56 {
+  animation: vayro-scatter-drift-56 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-4.550s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-57 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-60.66px, -6.72px); }
+}
+.vayro-scatter-drift-57 {
+  animation: vayro-scatter-drift-57 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.002s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-58 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(46.78px, -2.76px); }
+}
+.vayro-scatter-drift-58 {
+  animation: vayro-scatter-drift-58 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-2.572s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-59 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-25.34px, -49.81px); }
+}
+.vayro-scatter-drift-59 {
+  animation: vayro-scatter-drift-59 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-0.834s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-drift-60 {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(52.12px, 50.31px); }
+}
+.vayro-scatter-drift-60 {
+  animation: vayro-scatter-drift-60 calc(12.000s * var(--vayro-scatter-speed, 1)) ease-in-out infinite;
+  animation-delay: calc(-6.415s * var(--vayro-scatter-speed, 1));
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-1 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-1 {
+  animation: vayro-scatter-rotate-1 17.298s linear infinite;
+  animation-delay: -1.981s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-2 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-2 {
+  animation: vayro-scatter-rotate-2 10.022s linear infinite;
+  animation-delay: -3.907s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-3 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-3 {
+  animation: vayro-scatter-rotate-3 12.778s linear infinite;
+  animation-delay: -3.107s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-4 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-4 {
+  animation: vayro-scatter-rotate-4 13.071s linear infinite;
+  animation-delay: -1.373s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-5 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-5 {
+  animation: vayro-scatter-rotate-5 5.652s linear infinite;
+  animation-delay: -3.379s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-6 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-6 {
+  animation: vayro-scatter-rotate-6 12.172s linear infinite;
+  animation-delay: -1.930s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-7 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-7 {
+  animation: vayro-scatter-rotate-7 6.918s linear infinite;
+  animation-delay: -0.158s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-8 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-8 {
+  animation: vayro-scatter-rotate-8 18.419s linear infinite;
+  animation-delay: -1.264s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-9 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-9 {
+  animation: vayro-scatter-rotate-9 15.195s linear infinite;
+  animation-delay: -0.196s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-10 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-10 {
+  animation: vayro-scatter-rotate-10 10.370s linear infinite;
+  animation-delay: -1.506s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-11 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-11 {
+  animation: vayro-scatter-rotate-11 19.715s linear infinite;
+  animation-delay: -1.904s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-12 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-12 {
+  animation: vayro-scatter-rotate-12 10.250s linear infinite;
+  animation-delay: -2.495s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-13 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-13 {
+  animation: vayro-scatter-rotate-13 10.400s linear infinite;
+  animation-delay: -0.353s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-14 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-14 {
+  animation: vayro-scatter-rotate-14 17.032s linear infinite;
+  animation-delay: -0.741s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-15 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-15 {
+  animation: vayro-scatter-rotate-15 6.555s linear infinite;
+  animation-delay: -0.516s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-16 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-16 {
+  animation: vayro-scatter-rotate-16 10.701s linear infinite;
+  animation-delay: -0.560s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-17 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-17 {
+  animation: vayro-scatter-rotate-17 18.006s linear infinite;
+  animation-delay: -0.249s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-18 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-18 {
+  animation: vayro-scatter-rotate-18 17.028s linear infinite;
+  animation-delay: -1.727s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-19 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-19 {
+  animation: vayro-scatter-rotate-19 14.891s linear infinite;
+  animation-delay: -3.715s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-20 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-20 {
+  animation: vayro-scatter-rotate-20 11.102s linear infinite;
+  animation-delay: -2.788s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-21 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-21 {
+  animation: vayro-scatter-rotate-21 9.385s linear infinite;
+  animation-delay: -1.037s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-22 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-22 {
+  animation: vayro-scatter-rotate-22 18.710s linear infinite;
+  animation-delay: -0.882s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-23 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-23 {
+  animation: vayro-scatter-rotate-23 6.232s linear infinite;
+  animation-delay: -0.567s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-24 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-24 {
+  animation: vayro-scatter-rotate-24 18.905s linear infinite;
+  animation-delay: -1.792s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-25 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-25 {
+  animation: vayro-scatter-rotate-25 6.702s linear infinite;
+  animation-delay: -3.646s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-26 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-26 {
+  animation: vayro-scatter-rotate-26 10.155s linear infinite;
+  animation-delay: -0.277s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-27 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-27 {
+  animation: vayro-scatter-rotate-27 18.880s linear infinite;
+  animation-delay: -3.486s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-28 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-28 {
+  animation: vayro-scatter-rotate-28 19.764s linear infinite;
+  animation-delay: -1.665s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-29 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-29 {
+  animation: vayro-scatter-rotate-29 5.747s linear infinite;
+  animation-delay: -0.586s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-30 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-30 {
+  animation: vayro-scatter-rotate-30 6.601s linear infinite;
+  animation-delay: -3.826s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-31 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-31 {
+  animation: vayro-scatter-rotate-31 11.152s linear infinite;
+  animation-delay: -1.151s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-32 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-32 {
+  animation: vayro-scatter-rotate-32 14.289s linear infinite;
+  animation-delay: -1.103s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-33 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-33 {
+  animation: vayro-scatter-rotate-33 19.867s linear infinite;
+  animation-delay: -1.762s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-34 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-34 {
+  animation: vayro-scatter-rotate-34 14.993s linear infinite;
+  animation-delay: -1.222s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-35 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-35 {
+  animation: vayro-scatter-rotate-35 15.498s linear infinite;
+  animation-delay: -1.431s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-36 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-36 {
+  animation: vayro-scatter-rotate-36 15.765s linear infinite;
+  animation-delay: -3.271s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-37 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-37 {
+  animation: vayro-scatter-rotate-37 10.309s linear infinite;
+  animation-delay: -1.008s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-38 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-38 {
+  animation: vayro-scatter-rotate-38 17.100s linear infinite;
+  animation-delay: -1.025s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-39 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-39 {
+  animation: vayro-scatter-rotate-39 19.557s linear infinite;
+  animation-delay: -1.854s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-40 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-40 {
+  animation: vayro-scatter-rotate-40 19.461s linear infinite;
+  animation-delay: -3.809s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-41 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-41 {
+  animation: vayro-scatter-rotate-41 14.095s linear infinite;
+  animation-delay: -0.732s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-42 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-42 {
+  animation: vayro-scatter-rotate-42 4.235s linear infinite;
+  animation-delay: -1.552s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-43 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-43 {
+  animation: vayro-scatter-rotate-43 4.901s linear infinite;
+  animation-delay: -1.039s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-44 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-44 {
+  animation: vayro-scatter-rotate-44 12.425s linear infinite;
+  animation-delay: -0.000s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-45 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-45 {
+  animation: vayro-scatter-rotate-45 12.261s linear infinite;
+  animation-delay: -3.793s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-46 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-46 {
+  animation: vayro-scatter-rotate-46 11.268s linear infinite;
+  animation-delay: -0.774s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-47 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-47 {
+  animation: vayro-scatter-rotate-47 10.499s linear infinite;
+  animation-delay: -1.970s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-48 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-48 {
+  animation: vayro-scatter-rotate-48 5.849s linear infinite;
+  animation-delay: -2.470s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-49 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-49 {
+  animation: vayro-scatter-rotate-49 4.981s linear infinite;
+  animation-delay: -2.845s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-50 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-50 {
+  animation: vayro-scatter-rotate-50 9.044s linear infinite;
+  animation-delay: -2.022s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-51 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-51 {
+  animation: vayro-scatter-rotate-51 14.578s linear infinite;
+  animation-delay: -0.036s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-52 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-52 {
+  animation: vayro-scatter-rotate-52 15.369s linear infinite;
+  animation-delay: -3.385s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-53 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-53 {
+  animation: vayro-scatter-rotate-53 8.093s linear infinite;
+  animation-delay: -1.932s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-54 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-54 {
+  animation: vayro-scatter-rotate-54 10.864s linear infinite;
+  animation-delay: -2.499s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-55 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-55 {
+  animation: vayro-scatter-rotate-55 18.920s linear infinite;
+  animation-delay: -1.864s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-56 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-56 {
+  animation: vayro-scatter-rotate-56 16.291s linear infinite;
+  animation-delay: -2.275s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-57 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-57 {
+  animation: vayro-scatter-rotate-57 20.259s linear infinite;
+  animation-delay: -0.001s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-58 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-58 {
+  animation: vayro-scatter-rotate-58 9.914s linear infinite;
+  animation-delay: -1.286s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-59 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-59 {
+  animation: vayro-scatter-rotate-59 19.889s linear infinite;
+  animation-delay: -0.417s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes vayro-scatter-rotate-60 {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.vayro-scatter-rotate-60 {
+  animation: vayro-scatter-rotate-60 17.175s linear infinite;
+  animation-delay: -3.208s;
+  animation-play-state: var(--vayro-scatter-play-state, running);
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="vayro-scatter-float-"],
+  [class*="vayro-scatter-pulse-"],
+  [class*="vayro-scatter-drift-"],
+  [class*="vayro-scatter-rotate-"] {
+    animation: none !important;
+  }
+}
+
+  </style>
+  <defs>
+    <clipPath id="vayro-scatter-clip"><rect width="1920" height="1080"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="100%" height="100%" fill="#080A0F"/>
+  <g clip-path="url(#vayro-scatter-clip)">
+    <g transform="translate(129.33 120.32) rotate(123.24)"><g class="vayro-scatter-shape vayro-scatter-shape-1 vayro-scatter-drift-1 vayro-scatter-rotate-1"><path d="M 19.41 0.00 L 9.70 16.81 L -9.70 16.81 L -19.41 0.00 L -9.70 -16.81 L 9.70 -16.81 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.55" stroke-linejoin="round"/></g></g>
+    <g transform="translate(292.86 119.34) rotate(195.36)"><g class="vayro-scatter-shape vayro-scatter-shape-2 vayro-scatter-drift-2 vayro-scatter-rotate-2"><path d="M 0 -15.49 L 13.41 7.74 L -13.41 7.74 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.24" stroke-linejoin="round"/></g></g>
+    <g transform="translate(519.22 133.08) rotate(230.13)"><g class="vayro-scatter-shape vayro-scatter-shape-3 vayro-scatter-drift-3 vayro-scatter-rotate-3"><path d="M 0 -28.82 L 28.82 0 L 0 28.82 L -28.82 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.31" stroke-linejoin="round"/></g></g>
+    <g transform="translate(695.71 160.93) rotate(30.98)"><g class="vayro-scatter-shape vayro-scatter-shape-4 vayro-scatter-drift-4 vayro-scatter-rotate-4"><path d="M 11.28 0.00 L 5.64 9.77 L -5.64 9.77 L -11.28 0.00 L -5.64 -9.77 L 5.64 -9.77 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(875.17 88.80) rotate(15.50)"><g class="vayro-scatter-shape vayro-scatter-shape-5 vayro-scatter-drift-5 vayro-scatter-rotate-5"><path d="M 0 -15.92 L 13.79 7.96 L -13.79 7.96 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.27" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1027.47 133.50) rotate(334.98)"><g class="vayro-scatter-shape vayro-scatter-shape-6 vayro-scatter-drift-6 vayro-scatter-rotate-6"><path d="M 0 -11.90 L 11.90 0 L 0 11.90 L -11.90 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1186.05 63.06) rotate(116.09)"><g class="vayro-scatter-shape vayro-scatter-shape-7 vayro-scatter-drift-7 vayro-scatter-rotate-7"><path d="M 14.74 0.00 L 7.37 12.76 L -7.37 12.76 L -14.74 0.00 L -7.37 -12.76 L 7.37 -12.76 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.18" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1496.07 152.12) rotate(5.76)"><g class="vayro-scatter-shape vayro-scatter-shape-8 vayro-scatter-drift-8 vayro-scatter-rotate-8"><path d="M 0 -10.26 L 8.89 5.13 L -8.89 5.13 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1616.29 49.20) rotate(73.57)"><g class="vayro-scatter-shape vayro-scatter-shape-9 vayro-scatter-drift-9 vayro-scatter-rotate-9"><path d="M 0 -13.48 L 13.48 0 L 0 13.48 L -13.48 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.08" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1846.48 136.31) rotate(155.68)"><g class="vayro-scatter-shape vayro-scatter-shape-10 vayro-scatter-drift-10 vayro-scatter-rotate-10"><path d="M 13.20 0.00 L 6.60 11.43 L -6.60 11.43 L -13.20 0.00 L -6.60 -11.43 L 6.60 -11.43 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.06" stroke-linejoin="round"/></g></g>
+    <g transform="translate(44.14 322.25) rotate(45.30)"><g class="vayro-scatter-shape vayro-scatter-shape-11 vayro-scatter-drift-11 vayro-scatter-rotate-11"><path d="M 0 -20.96 L 18.15 10.48 L -18.15 10.48 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.68" stroke-linejoin="round"/></g></g>
+    <g transform="translate(297.25 258.72) rotate(338.30)"><g class="vayro-scatter-shape vayro-scatter-shape-12 vayro-scatter-drift-12 vayro-scatter-rotate-12"><path d="M 0 -13.09 L 13.09 0 L 0 13.09 L -13.09 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.05" stroke-linejoin="round"/></g></g>
+    <g transform="translate(525.68 280.13) rotate(266.29)"><g class="vayro-scatter-shape vayro-scatter-shape-13 vayro-scatter-drift-13 vayro-scatter-rotate-13"><path d="M 21.33 0.00 L 10.66 18.47 L -10.66 18.47 L -21.33 0.00 L -10.66 -18.47 L 10.66 -18.47 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.71" stroke-linejoin="round"/></g></g>
+    <g transform="translate(619.48 229.44) rotate(96.26)"><g class="vayro-scatter-shape vayro-scatter-shape-14 vayro-scatter-drift-14 vayro-scatter-rotate-14"><path d="M 0 -18.01 L 15.59 9.00 L -15.59 9.00 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.44" stroke-linejoin="round"/></g></g>
+    <g transform="translate(865.92 278.62) rotate(335.94)"><g class="vayro-scatter-shape vayro-scatter-shape-15 vayro-scatter-drift-15 vayro-scatter-rotate-15"><path d="M 0 -18.12 L 18.12 0 L 0 18.12 L -18.12 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.45" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1128.47 211.48) rotate(61.05)"><g class="vayro-scatter-shape vayro-scatter-shape-16 vayro-scatter-drift-16 vayro-scatter-rotate-16"><path d="M 11.84 0.00 L 5.92 10.25 L -5.92 10.25 L -11.84 0.00 L -5.92 -10.25 L 5.92 -10.25 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1287.01 303.69) rotate(262.63)"><g class="vayro-scatter-shape vayro-scatter-shape-17 vayro-scatter-drift-17 vayro-scatter-rotate-17"><path d="M 0 -20.34 L 17.62 10.17 L -17.62 10.17 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.63" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1452.41 323.55) rotate(168.19)"><g class="vayro-scatter-shape vayro-scatter-shape-18 vayro-scatter-drift-18 vayro-scatter-rotate-18"><path d="M 0 -22.46 L 22.46 0 L 0 22.46 L -22.46 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.80" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1628.03 233.23) rotate(1.93)"><g class="vayro-scatter-shape vayro-scatter-shape-19 vayro-scatter-drift-19 vayro-scatter-rotate-19"><path d="M 16.75 0.00 L 8.38 14.51 L -8.38 14.51 L -16.75 0.00 L -8.38 -14.51 L 8.38 -14.51 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.34" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1870.68 217.58) rotate(58.65)"><g class="vayro-scatter-shape vayro-scatter-shape-20 vayro-scatter-drift-20 vayro-scatter-rotate-20"><path d="M 0 -19.70 L 17.06 9.85 L -17.06 9.85 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.58" stroke-linejoin="round"/></g></g>
+    <g transform="translate(161.19 431.44) rotate(5.40)"><g class="vayro-scatter-shape vayro-scatter-shape-21 vayro-scatter-drift-21 vayro-scatter-rotate-21"><path d="M 0 -24.40 L 24.40 0 L 0 24.40 L -24.40 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.95" stroke-linejoin="round"/></g></g>
+    <g transform="translate(344.17 457.39) rotate(332.35)"><g class="vayro-scatter-shape vayro-scatter-shape-22 vayro-scatter-drift-22 vayro-scatter-rotate-22"><path d="M 28.27 0.00 L 14.13 24.48 L -14.13 24.48 L -28.27 0.00 L -14.13 -24.48 L 14.13 -24.48 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.26" stroke-linejoin="round"/></g></g>
+    <g transform="translate(497.92 401.73) rotate(101.19)"><g class="vayro-scatter-shape vayro-scatter-shape-23 vayro-scatter-drift-23 vayro-scatter-rotate-23"><path d="M 0 -17.21 L 14.90 8.60 L -14.90 8.60 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.38" stroke-linejoin="round"/></g></g>
+    <g transform="translate(627.18 467.54) rotate(170.73)"><g class="vayro-scatter-shape vayro-scatter-shape-24 vayro-scatter-drift-24 vayro-scatter-rotate-24"><path d="M 0 -21.84 L 21.84 0 L 0 21.84 L -21.84 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.75" stroke-linejoin="round"/></g></g>
+    <g transform="translate(829.32 489.64) rotate(142.52)"><g class="vayro-scatter-shape vayro-scatter-shape-25 vayro-scatter-drift-25 vayro-scatter-rotate-25"><path d="M 27.60 0.00 L 13.80 23.90 L -13.80 23.90 L -27.60 0.00 L -13.80 -23.90 L 13.80 -23.90 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.21" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1048.80 419.43) rotate(262.30)"><g class="vayro-scatter-shape vayro-scatter-shape-26 vayro-scatter-drift-26 vayro-scatter-rotate-26"><path d="M 0 -12.64 L 10.94 6.32 L -10.94 6.32 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.01" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1221.53 438.94) rotate(98.58)"><g class="vayro-scatter-shape vayro-scatter-shape-27 vayro-scatter-drift-27 vayro-scatter-rotate-27"><path d="M 0 -20.24 L 20.24 0 L 0 20.24 L -20.24 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.62" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1457.47 397.16) rotate(14.53)"><g class="vayro-scatter-shape vayro-scatter-shape-28 vayro-scatter-drift-28 vayro-scatter-rotate-28"><path d="M 12.44 0.00 L 6.22 10.77 L -6.22 10.77 L -12.44 0.00 L -6.22 -10.77 L 6.22 -10.77 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1572.02 381.02) rotate(25.65)"><g class="vayro-scatter-shape vayro-scatter-shape-29 vayro-scatter-drift-29 vayro-scatter-rotate-29"><path d="M 0 -11.55 L 10.00 5.77 L -10.00 5.77 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1794.64 400.74) rotate(283.43)"><g class="vayro-scatter-shape vayro-scatter-shape-30 vayro-scatter-drift-30 vayro-scatter-rotate-30"><path d="M 0 -17.16 L 17.16 0 L 0 17.16 L -17.16 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.37" stroke-linejoin="round"/></g></g>
+    <g transform="translate(156.54 630.74) rotate(186.70)"><g class="vayro-scatter-shape vayro-scatter-shape-31 vayro-scatter-drift-31 vayro-scatter-rotate-31"><path d="M 14.13 0.00 L 7.06 12.24 L -7.06 12.24 L -14.13 0.00 L -7.06 -12.24 L 7.06 -12.24 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.13" stroke-linejoin="round"/></g></g>
+    <g transform="translate(214.86 582.63) rotate(243.83)"><g class="vayro-scatter-shape vayro-scatter-shape-32 vayro-scatter-drift-32 vayro-scatter-rotate-32"><path d="M 0 -24.61 L 21.31 12.30 L -21.31 12.30 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.97" stroke-linejoin="round"/></g></g>
+    <g transform="translate(414.91 605.08) rotate(60.72)"><g class="vayro-scatter-shape vayro-scatter-shape-33 vayro-scatter-drift-33 vayro-scatter-rotate-33"><path d="M 0 -23.87 L 23.87 0 L 0 23.87 L -23.87 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.91" stroke-linejoin="round"/></g></g>
+    <g transform="translate(719.32 660.68) rotate(41.61)"><g class="vayro-scatter-shape vayro-scatter-shape-34 vayro-scatter-drift-34 vayro-scatter-rotate-34"><path d="M 27.61 0.00 L 13.81 23.91 L -13.81 23.91 L -27.61 0.00 L -13.81 -23.91 L 13.81 -23.91 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.21" stroke-linejoin="round"/></g></g>
+    <g transform="translate(900.79 642.49) rotate(34.99)"><g class="vayro-scatter-shape vayro-scatter-shape-35 vayro-scatter-drift-35 vayro-scatter-rotate-35"><path d="M 0 -11.49 L 9.95 5.75 L -9.95 5.75 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1117.39 613.66) rotate(188.13)"><g class="vayro-scatter-shape vayro-scatter-shape-36 vayro-scatter-drift-36 vayro-scatter-rotate-36"><path d="M 0 -14.10 L 14.10 0 L 0 14.10 L -14.10 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.13" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1288.99 581.40) rotate(288.70)"><g class="vayro-scatter-shape vayro-scatter-shape-37 vayro-scatter-drift-37 vayro-scatter-rotate-37"><path d="M 17.53 0.00 L 8.76 15.18 L -8.76 15.18 L -17.53 0.00 L -8.76 -15.18 L 8.76 -15.18 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.40" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1515.56 585.27) rotate(260.91)"><g class="vayro-scatter-shape vayro-scatter-shape-38 vayro-scatter-drift-38 vayro-scatter-rotate-38"><path d="M 0 -25.59 L 22.16 12.79 L -22.16 12.79 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.05" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1604.19 634.78) rotate(112.21)"><g class="vayro-scatter-shape vayro-scatter-shape-39 vayro-scatter-drift-39 vayro-scatter-rotate-39"><path d="M 0 -20.56 L 20.56 0 L 0 20.56 L -20.56 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.64" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1828.21 699.60) rotate(12.26)"><g class="vayro-scatter-shape vayro-scatter-shape-40 vayro-scatter-drift-40 vayro-scatter-rotate-40"><path d="M 28.33 0.00 L 14.16 24.53 L -14.16 24.53 L -28.33 0.00 L -14.16 -24.53 L 14.16 -24.53 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.27" stroke-linejoin="round"/></g></g>
+    <g transform="translate(32.61 872.15) rotate(301.38)"><g class="vayro-scatter-shape vayro-scatter-shape-41 vayro-scatter-drift-41 vayro-scatter-rotate-41"><path d="M 0 -29.69 L 25.71 14.84 L -25.71 14.84 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.38" stroke-linejoin="round"/></g></g>
+    <g transform="translate(340.35 741.62) rotate(36.35)"><g class="vayro-scatter-shape vayro-scatter-shape-42 vayro-scatter-drift-42 vayro-scatter-rotate-42"><path d="M 0 -23.57 L 23.57 0 L 0 23.57 L -23.57 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.89" stroke-linejoin="round"/></g></g>
+    <g transform="translate(511.87 795.18) rotate(2.17)"><g class="vayro-scatter-shape vayro-scatter-shape-43 vayro-scatter-drift-43 vayro-scatter-rotate-43"><path d="M 27.01 0.00 L 13.50 23.39 L -13.50 23.39 L -27.01 0.00 L -13.50 -23.39 L 13.50 -23.39 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.16" stroke-linejoin="round"/></g></g>
+    <g transform="translate(625.20 875.74) rotate(351.95)"><g class="vayro-scatter-shape vayro-scatter-shape-44 vayro-scatter-drift-44 vayro-scatter-rotate-44"><path d="M 0 -10.57 L 9.15 5.28 L -9.15 5.28 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(855.98 845.69) rotate(346.88)"><g class="vayro-scatter-shape vayro-scatter-shape-45 vayro-scatter-drift-45 vayro-scatter-rotate-45"><path d="M 0 -11.51 L 11.51 0 L 0 11.51 L -11.51 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.00" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1048.12 774.70) rotate(172.55)"><g class="vayro-scatter-shape vayro-scatter-shape-46 vayro-scatter-drift-46 vayro-scatter-rotate-46"><path d="M 15.50 0.00 L 7.75 13.42 L -7.75 13.42 L -15.50 0.00 L -7.75 -13.42 L 7.75 -13.42 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.24" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1278.38 818.53) rotate(224.24)"><g class="vayro-scatter-shape vayro-scatter-shape-47 vayro-scatter-drift-47 vayro-scatter-rotate-47"><path d="M 0 -26.01 L 22.53 13.01 L -22.53 13.01 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.08" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1383.55 770.76) rotate(87.11)"><g class="vayro-scatter-shape vayro-scatter-shape-48 vayro-scatter-drift-48 vayro-scatter-rotate-48"><path d="M 0 -28.38 L 28.38 0 L 0 28.38 L -28.38 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.27" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1660.92 879.33) rotate(283.85)"><g class="vayro-scatter-shape vayro-scatter-shape-49 vayro-scatter-drift-49 vayro-scatter-rotate-49"><path d="M 22.42 0.00 L 11.21 19.41 L -11.21 19.41 L -22.42 0.00 L -11.21 -19.41 L 11.21 -19.41 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.79" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1832.32 806.15) rotate(112.87)"><g class="vayro-scatter-shape vayro-scatter-shape-50 vayro-scatter-drift-50 vayro-scatter-rotate-50"><path d="M 0 -23.46 L 20.31 11.73 L -20.31 11.73 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.88" stroke-linejoin="round"/></g></g>
+    <g transform="translate(64.66 1026.89) rotate(247.66)"><g class="vayro-scatter-shape vayro-scatter-shape-51 vayro-scatter-drift-51 vayro-scatter-rotate-51"><path d="M 0 -25.25 L 25.25 0 L 0 25.25 L -25.25 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.02" stroke-linejoin="round"/></g></g>
+    <g transform="translate(285.24 1051.27) rotate(9.88)"><g class="vayro-scatter-shape vayro-scatter-shape-52 vayro-scatter-drift-52 vayro-scatter-rotate-52"><path d="M 27.85 0.00 L 13.93 24.12 L -13.93 24.12 L -27.85 0.00 L -13.93 -24.12 L 13.93 -24.12 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.23" stroke-linejoin="round"/></g></g>
+    <g transform="translate(473.14 929.03) rotate(85.91)"><g class="vayro-scatter-shape vayro-scatter-shape-53 vayro-scatter-drift-53 vayro-scatter-rotate-53"><path d="M 0 -16.15 L 13.99 8.07 L -13.99 8.07 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.29" stroke-linejoin="round"/></g></g>
+    <g transform="translate(631.48 1007.17) rotate(190.00)"><g class="vayro-scatter-shape vayro-scatter-shape-54 vayro-scatter-drift-54 vayro-scatter-rotate-54"><path d="M 0 -16.63 L 16.63 0 L 0 16.63 L -16.63 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.33" stroke-linejoin="round"/></g></g>
+    <g transform="translate(832.48 1017.29) rotate(345.81)"><g class="vayro-scatter-shape vayro-scatter-shape-55 vayro-scatter-drift-55 vayro-scatter-rotate-55"><path d="M 17.82 0.00 L 8.91 15.43 L -8.91 15.43 L -17.82 0.00 L -8.91 -15.43 L 8.91 -15.43 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.43" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1110.51 1022.19) rotate(21.61)"><g class="vayro-scatter-shape vayro-scatter-shape-56 vayro-scatter-drift-56 vayro-scatter-rotate-56"><path d="M 0 -29.30 L 25.37 14.65 L -25.37 14.65 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.34" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1205.58 929.69) rotate(59.02)"><g class="vayro-scatter-shape vayro-scatter-shape-57 vayro-scatter-drift-57 vayro-scatter-rotate-57"><path d="M 0 -21.32 L 21.32 0 L 0 21.32 L -21.32 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.71" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1379.22 931.58) rotate(347.93)"><g class="vayro-scatter-shape vayro-scatter-shape-58 vayro-scatter-drift-58 vayro-scatter-rotate-58"><path d="M 21.75 0.00 L 10.88 18.84 L -10.88 18.84 L -21.75 0.00 L -10.88 -18.84 L 10.88 -18.84 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.74" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1686.06 979.48) rotate(30.20)"><g class="vayro-scatter-shape vayro-scatter-shape-59 vayro-scatter-drift-59 vayro-scatter-rotate-59"><path d="M 0 -16.41 L 14.21 8.20 L -14.21 8.20 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="1.31" stroke-linejoin="round"/></g></g>
+    <g transform="translate(1817.22 1005.25) rotate(234.00)"><g class="vayro-scatter-shape vayro-scatter-shape-60 vayro-scatter-drift-60 vayro-scatter-rotate-60"><path d="M 0 -25.62 L 25.62 0 L 0 25.62 L -25.62 0 Z" fill="none" stroke="#8B5CF6" stroke-opacity="0.550" stroke-width="2.05" stroke-linejoin="round"/></g></g>
+  </g>
+</svg>

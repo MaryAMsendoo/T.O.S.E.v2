@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1440" height="560" preserveAspectRatio="none" viewBox="0 0 1440 560"><g mask="url(&quot;#SvgjsMask1000&quot;)" fill="none"><rect width="1440" height="560" x="0" y="0" fill="#0e2a47"></rect><path d="M1193.804,223.695C1216.749,224.945,1241.273,218.523,1253.127,198.838C1265.277,178.662,1260.805,153.086,1248.366,133.087C1236.651,114.252,1215.983,103.789,1193.804,103.463C1170.988,103.128,1147.369,111.437,1136.392,131.441C1125.728,150.876,1132.998,174.11,1144.711,192.932C1155.647,210.505,1173.137,222.569,1193.804,223.695" fill="rgba(28, 83, 142, 0.4)" class="triangle-float1"></path><path d="M551.8219393814946 573.4852731761883L698.140490989179 505.42550262048985 584.0161868631661 422.50934219392377z" fill="rgba(28, 83, 142, 0.4)" class="triangle-float2"></path><path d="M960.1004557821299 415.0268033334983L834.8131995530995 383.7891819562123 928.8628344048439 540.3140595625287z" fill="rgba(28, 83, 142, 0.4)" class="triangle-float3"></path><path d="M500.09366409880136 410.01053848681266L452.59488605635585 503.2321392715736 545.8164868411168 550.730917314019 593.3152648835622 457.5093165292582z" fill="rgba(28, 83, 142, 0.4)" class="triangle-float2"></path><path d="M1015.946,487.071C1042.877,487.788,1067.431,470.991,1079.892,447.105C1091.519,424.818,1086.725,398.328,1073.343,377.048C1060.879,357.228,1039.358,345.171,1015.946,345.42C992.965,345.664,972.338,358.473,960.625,378.246C948.667,398.432,947.007,422.934,957.639,443.849C969.389,466.964,990.025,486.381,1015.946,487.071" fill="rgba(28, 83, 142, 0.4)" class="triangle-float2"></path><path d="M193.564,354.298C214.239,355.537,237.309,354.406,248.989,337.301C261.861,318.451,261.701,292.241,248.799,273.411C237.129,256.378,214.187,255.418,193.564,256.407C175.137,257.291,156.303,262.49,146.8,278.302C137.044,294.535,138.637,315.153,148.562,331.283C158.026,346.663,175.538,353.218,193.564,354.298" fill="rgba(28, 83, 142, 0.4)" class="triangle-float1"></path></g><defs><mask id="SvgjsMask1000"><rect width="1440" height="560" fill="#ffffff"></rect></mask><style>
+                @keyframes float1 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-10px, 0)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float1 {
+                    animation: float1 5s infinite;
+                }
+
+                @keyframes float2 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-5px, -5px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float2 {
+                    animation: float2 4s infinite;
+                }
+
+                @keyframes float3 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(0, -10px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float3 {
+                    animation: float3 6s infinite;
+                }
+            </style></defs></svg>
