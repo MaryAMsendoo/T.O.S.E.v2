@@ -52,7 +52,7 @@ function LogoCard({ icon: Icon, name, sub }: typeof PARTNERS[0]) {
 export default function PartnersSection() {
   return (
     <section
-      className="relative overflow-hidden py-14"
+      className="relative overflow-hidden mb-20 py-14"
       style={{ background: "#0a0a18" }}
     >
       {/* Top & bottom hairline borders with purple glow */}

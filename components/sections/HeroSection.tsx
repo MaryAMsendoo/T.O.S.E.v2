@@ -93,7 +93,7 @@ export default function HeroSection() {
               alt="T.O.S.E app on mobile"
               width={1000}
               height={1000}
-              className="absolute md:top-1/3 top-1/4S max-w-[900px] w-[450px] lg:w-[550px] object-cover rotate-[200deg]"
+              className="absolute md:top-1/3 top-1/4 max-w-[900px] w-[450px] lg:w-[550px] object-cover rotate-[200deg]"
               priority
             />          </motion.div>
 
