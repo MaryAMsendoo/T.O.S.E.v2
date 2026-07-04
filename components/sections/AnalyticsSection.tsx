@@ -21,7 +21,7 @@ export default function AnalyticsSection() {
                         backgroundRepeat: "no-repeat",
                         backgroundPosition: "center",
                         backgroundSize: "cover",
-                        opacity: 0.3,
+                        opacity: 0.2,
                     }}
                     animate={{
                         scale: [1, 1.05, 1],

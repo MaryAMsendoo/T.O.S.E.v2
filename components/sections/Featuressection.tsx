@@ -100,7 +100,7 @@ export default function FeaturesSection() {
                         backgroundRepeat: "no-repeat",
                         backgroundPosition: "center",
                         backgroundSize: "cover",
-                        opacity: 0.7,
+                        opacity: 0.3,
                     }}
                     animate={{
                         scale: [1, 1.05, 1],
