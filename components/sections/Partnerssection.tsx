@@ -70,7 +70,7 @@ export default function PartnersSection() {
 
   return (
     <section
-      className="relative overflow-hidden py-14"
+      className="relative overflow-hidden py-14 mb-10"
       style={{ background: "#0a0a18" }}
     >
       {/* Top hairline */}
